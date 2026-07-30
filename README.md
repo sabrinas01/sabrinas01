@@ -23,9 +23,9 @@ Trabajo con startups caóticas y equipos en transformación digital que necesita
 
 ## 🌟Proyecto Destacado: Notion Flow Auditor (NFA)
 
-**[Ver repositorio →](https://github.com/sabrinas01/Flow_Auditor)**
+**[Ver repositorio <-](https://github.com/sabrinas01/Flow_Auditor)**
 
-**[Ver dashboard →](https://sabrinas01.github.io/Flow_Auditor/)**
+**[Ver dashboard <-](https://sabrinas01.github.io/Flow_Auditor/)**
 
 NFA es una herramienta que comenzó como una necesidad personal (auditar mi propio flujo de trabajo como AF Técnica) se convirtió en un proyecto que demuestra mi metodología end-to-end: análisis de proceso → especificación clara → documentación ejecutable.
 
@@ -58,9 +58,9 @@ Acompañamiento semanal o bi-semanal: validación de requerimientos en tiempo re
 
 **Gestión de trabajo:** Jira · Confluence · Notion · Make (automatización)
 
-**Desarrollo & validación:** SQL · Git · QA testing
+**Desarrollo & validación:** SQL · Git · Pruebas manuales
 
-**Metodología:** Scrum · User stories (INVEST) · Métricas de flujo · Análisis técnico de requerimientos
+**Metodología:** Scrum · User stories · Métricas de flujo · Análisis técnico de requerimientos
 
 ---
 

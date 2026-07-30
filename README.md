@@ -25,7 +25,7 @@ Trabajo con startups caóticas y equipos en transformación digital que necesita
 
 **[Ver repositorio →](https://github.com/sabrinas01/Flow_Auditor)**
 
-**[Ver dashboard →] (https://sabrinas01.github.io/Flow_Auditor/)**
+**[Ver dashboard →](https://sabrinas01.github.io/Flow_Auditor/)**
 
 NFA es una herramienta que comenzó como una necesidad personal (auditar mi propio flujo de trabajo como AF Técnica) se convirtió en un proyecto que demuestra mi metodología end-to-end: análisis de proceso → especificación clara → documentación ejecutable.
 
@@ -68,10 +68,9 @@ Acompañamiento semanal o bi-semanal: validación de requerimientos en tiempo re
 
 **Ubicación:** San Juan, Argentina — Remota, con opción híbrida en San Juan, Mendoza y Córdoba
 
-**Modalidades:** Proyecto puntual · Soporte por sprint · Retainer mensual
 
 **Primer paso:** Agendemos una sesión de diagnostico SIN CARGO 
-- **[Haz clic acá] (https://calendly.com/sanso-s)**
+- **[Haz clic acá](https://calendly.com/sanso-s)**
 ---
 
 ## Recursos Públicos

@@ -30,11 +30,6 @@ Trabajo con startups caóticas y equipos en transformación digital que necesita
 
 NFA es una herramienta que comenzó como una necesidad personal (auditar mi propio flujo de trabajo como AF Técnica) se convirtió en un proyecto que demuestra mi metodología end-to-end: análisis de proceso → especificación clara → documentación ejecutable.
 
-**Qué demuestra:**
-- Cómo paso de "tengo un proceso caótico" a "documentación que el equipo entiende en 5 minutos"
-- Uso práctico de Notion como hub de operaciones.
-- Integración de herramientas (Jira, Confluence, automatización)
-- Iteración pública: evolución de solución v1 → v2 con criterio técnico visible
 
 # Tribu del papel
 

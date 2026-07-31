@@ -21,7 +21,8 @@ Trabajo con startups caóticas y equipos en transformación digital que necesita
 
 ---
 
-## 🌟Proyecto Destacado: Notion Flow Auditor (NFA)
+## 🌟Proyectos: 
+# Notion Flow Auditor (NFA)
 
 **[Ver repositorio <-](https://github.com/sabrinas01/Flow_Auditor)**
 
@@ -35,6 +36,9 @@ NFA es una herramienta que comenzó como una necesidad personal (auditar mi prop
 - Integración de herramientas (Jira, Confluence, automatización)
 - Iteración pública: evolución de solución v1 → v2 con criterio técnico visible
 
+# Tribu del papel
+
+**[Ver repositorio 👈🏽](https://gitlab.com/bitacorait-group1/tribudelpapel)**
 ---
 
 ## Servicios Freelance

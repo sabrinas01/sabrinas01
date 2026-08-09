@@ -1,5 +1,6 @@
 
 ![El Puente Técnico](./assets/SANSOSABRINA_BITACORAIT.jpg)
+**[Mi sitio web 👈🏽](https://landingservicios.lovable.app/)**
 
 
 # Sabrina Sanso | El Puente Técnico 🌉
@@ -36,18 +37,7 @@ NFA es una herramienta que comenzó como una necesidad personal (auditar mi prop
 **[Ver repositorio 👈🏽](https://gitlab.com/bitacorait-group1/tribudelpapel)**
 ---
 
-## Servicios Freelance
 
-Trabajo remoto en LATAM. Proyectos desde 2-4 semanas hasta relaciones de soporte continuo.
-
-**💚Diagnóstico Funcional**
-Auditoría de procesos, identificación de ambigüedades en requerimientos, mapeo de flujos técnicos, recomendaciones de especificación.
-
-**💚Ingeniería de Backlog (Sprint Ready)**
-Transformación de historias caóticas en user stories técnicas, documentación de APIs, criterios de aceptación rigurosos, BPMN ejecutable. Tu backlog sale con especificación lista para que dev construya sin fricciones.
-
-**💚Soporte Funcional Continuo**
-Acompañamiento semanal o bi-semanal: validación de requerimientos en tiempo real, sesiones de especificación, clarificación técnica, documentación viva que evoluciona con el sprint.
 
 ---
 
@@ -69,7 +59,7 @@ Acompañamiento semanal o bi-semanal: validación de requerimientos en tiempo re
 
 
 **Primer paso:** Agendemos una sesión de diagnostico SIN CARGO 
-- **[Haz clic acá](https://calendly.com/sanso-s)**
+- **[Haz clic acá](https://calendar.notion.so/meet/sabrysanscaadas/bitacorait)**
 ---
 
 ## Recursos Públicos

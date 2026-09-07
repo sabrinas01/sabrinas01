@@ -32,9 +32,13 @@ Trabajo con startups caóticas y equipos en transformación digital que necesita
 NFA es una herramienta que comenzó como una necesidad personal (auditar mi propio flujo de trabajo como AF Técnica) se convirtió en un proyecto que demuestra mi metodología end-to-end: análisis de proceso → especificación clara → documentación ejecutable.
 
 
-# Tribu del papel
+# Página web para mi emprendimiento de Sabri Studios
 
-**[Ver repositorio 👈🏽](https://gitlab.com/bitacorait-group1/tribudelpapel)**
+**[Ver repositorio <-](https://github.com/sabrinas01/web_sabristudios)**
+
+
+
+
 ---
 
 

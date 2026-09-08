@@ -35,7 +35,10 @@ NFA es una herramienta que comenzó como una necesidad personal (auditar mi prop
 # Página web para mi emprendimiento de Sabri Studios
 
 **[Ver repositorio <-](https://github.com/sabrinas01/web_sabristudios)**
+
 **[Visitar página web <-](https://web-sabristudios.vercel.app/)**
+
+Sabri Studios es mi emprendimiento que se dedica al desarrollo de páginas web para emprendedores y negocios.
 
 
 ---

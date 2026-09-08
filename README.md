@@ -35,12 +35,7 @@ NFA es una herramienta que comenzó como una necesidad personal (auditar mi prop
 # Página web para mi emprendimiento de Sabri Studios
 
 **[Ver repositorio <-](https://github.com/sabrinas01/web_sabristudios)**
-
-
-
-
----
-
+**[Visitar página web <-](https://web-sabristudios.vercel.app/)**
 
 
 ---
@@ -76,4 +71,4 @@ Comparto mi bitácora técnica en Bitacora IT:
 
 ---
 
-*Última actualización: Julio 2026*
+*Última actualización: Septiembre 2026*

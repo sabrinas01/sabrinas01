@@ -1,6 +1,5 @@
 
 ![El Puente Técnico](./assets/SANSOSABRINA_BITACORAIT.jpg)
-**[Mi sitio web 👈🏽](https://landingservicios.lovable.app/)**
 
 
 # Sabrina Sanso | El Puente Técnico 🌉
@@ -13,9 +12,9 @@ Si tu equipo arranca el sprint sin saber exactamente qué construir, el problema
 
 ## Expertise Core
 
-**Analista Funcional Técnica** | Documentación de APIs (OpenAPI/Swagger) | BPMN | UML | Criterios de aceptación técnicos | Historias de usuario con validaciones explícitas | SQL (My sql, Microsoft SQL Server)
+**Analista Funcional Técnica** | Documentación de APIs (OpenAPI/Swagger) | BPMN | UML (diagrams.net| Criterios de aceptación técnicos | Historias de usuario con validaciones explícitas | SQL (My sql, Microsoft SQL Server) | Jira , Confluence | Azure Dev Ops
 
-**Scrum Master** | Flujo de trabajo (Velocity, Lead Time, Cycle Time) | Métricas de valor | Destrabar impedimentos.
+**Scrum Master** | Flujo de trabajo | Métricas de valor | Destrabar impedimentos.
 Marcos de trabajo: Scrum, Kanban, Scrumban
 
 Trabajo con startups caóticas y equipos en transformación digital que necesitan especificación clara desde el primer día.
@@ -29,7 +28,7 @@ Trabajo con startups caóticas y equipos en transformación digital que necesita
 
 **[Ver dashboard <-](https://sabrinas01.github.io/Flow_Auditor/)**
 
-NFA es una herramienta que comenzó como una necesidad personal (auditar mi propio flujo de trabajo como AF Técnica) se convirtió en un proyecto que demuestra mi metodología end-to-end: análisis de proceso → especificación clara → documentación ejecutable.
+NFA es una herramienta que comenzó como una necesidad personal (auditar mi propio flujo de trabajo) se convirtió en un proyecto que demuestra mi metodología end-to-end: análisis de proceso → especificación clara → documentación ejecutable.
 
 
 # Página web para mi emprendimiento de Sabri Studios
@@ -61,14 +60,15 @@ Sabri Studios es mi emprendimiento que se dedica al desarrollo de páginas web p
 
 
 **Primer paso:** Agendemos una sesión de diagnostico SIN CARGO 
-- **[Haz clic acá](https://calendar.notion.so/meet/sabrysanscaadas/bitacorait)**
+- **[Sesión de diagnostico gratuita](https://calendar.notion.so/meet/sabrysanscaadas/bitacorait)**
 ---
 
 ## Recursos Públicos
 
 Comparto mi bitácora técnica en Bitacora IT:
-- **LinkedIn:** [Sabrina Sanso](https://www.linkedin.com/in/sabrinasanso/) — Posts sobre especificación, APIs, BPMN, decisiones técnicas
-- **Instagram:** [@bitacorait](https://www.instagram.com/bitacorait/) — Contenido visual, paso a paso, NFA en público
+- **LinkedIn:** [Sabrina Sanso](https://www.linkedin.com/in/sabrinasanso/)
+- **Instagram:** [@bitacorait](https://www.instagram.com/bitacorait/)
+- **[Mi sitio web 👈🏽](https://landingservicios.lovable.app/)**
 ---
 **¿Tu equipo necesita que alguien traduzca el caos en especificaciones rigurosas?** Conectemos.
 

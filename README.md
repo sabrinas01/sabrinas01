@@ -46,7 +46,7 @@ Sabri Studios es mi emprendimiento que se dedica al desarrollo de páginas web p
 
 **Herramientas de especificación:** OpenAPI/Swagger · BPMN (Bizagi) · UML · Markdown
 
-**Gestión de trabajo:** Jira · Confluence · Notion · Make (automatización)
+**Gestión de trabajo:** Jira · Confluence · Notion · Make (automatización) · Claude Code
 
 **Desarrollo & validación:** SQL · Git · Pruebas manuales
 

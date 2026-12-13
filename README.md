@@ -22,7 +22,7 @@ Trabajo con startups caóticas y equipos en transformación digital que necesita
 ---
 
 ## 🌟Proyectos: 
-# Notion Flow Auditor (NFA)
+# Asistente de Sabry (Antes: Notion Flow Auditor (NFA)
 
 **[Ver repositorio <-](https://github.com/sabrinas01/Flow_Auditor)**
 
@@ -46,9 +46,9 @@ Sabri Studios es mi emprendimiento que se dedica al desarrollo de páginas web p
 
 **Herramientas de especificación:** OpenAPI/Swagger · BPMN (Bizagi) · UML · Markdown
 
-**Gestión de trabajo:** Jira · Confluence · Notion · Make (automatización) · Claude Code
+**Gestión de trabajo:** Jira · Confluence · Notion · Make (automatización)  
 
-**Desarrollo & validación:** SQL · Git · Pruebas manuales
+**Desarrollo & validación:** SQL · Git · Pruebas manuales · Claude Code · Antigravity · Google Stitch
 
 **Metodología:** Scrum · User stories · Métricas de flujo · Análisis técnico de requerimientos
 

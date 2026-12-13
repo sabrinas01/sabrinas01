@@ -74,4 +74,4 @@ Comparto mi bitácora técnica en Bitacora IT:
 
 ---
 
-*Última actualización: Septiembre 2026*
+*Última actualización: Diciembre 2026*
